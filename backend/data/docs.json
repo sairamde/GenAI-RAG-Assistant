@@ -1,0 +1,42 @@
+[
+    {
+        "title": "LIC Working Hours Policy",
+        "content": "Employees must report to office between 9:30 AM and 5:30 PM from Monday to Friday. Branch managers may adjust timings based on operational requirements."
+    },
+    {
+        "title": "LIC Leave Policy",
+        "content": "Employees are entitled to 25 earned leaves annually. Casual leave is limited to 12 days per year. Medical leave exceeding 3 consecutive days requires medical certification."
+    },
+    {
+        "title": "LIC Agent Commission Policy",
+        "content": "Insurance agents receive commission based on premium collected. Commission percentages vary depending on the type of policy sold and duration of the premium plan."
+    },
+    {
+        "title": "LIC Policy Issuance Guidelines",
+        "content": "All insurance proposals must undergo underwriting review. Policy issuance is subject to risk assessment, document verification, and premium payment confirmation."
+    },
+    {
+        "title": "LIC Claim Settlement Policy",
+        "content": "Death and maturity claims are processed within 30 days after submission of complete documentation. Delays may occur if verification or investigation is required."
+    },
+    {
+        "title": "LIC Customer Data Protection Policy",
+        "content": "Customer personal and financial data must be handled confidentially. Employees are prohibited from sharing client information with unauthorized individuals."
+    },
+    {
+        "title": "LIC Premium Payment Policy",
+        "content": "Policyholders must pay premiums on or before the due date. A grace period of 30 days is provided for premium payment. Failure to pay within the grace period may result in policy lapse."
+    },
+    {
+        "title": "LIC Work From Home Policy",
+        "content": "Administrative staff may work remotely with approval from senior management. Branch-level operational staff are required to work on-site."
+    },
+    {
+        "title": "LIC Code of Ethics",
+        "content": "All employees and agents must maintain transparency, honesty, and professionalism while dealing with customers. Misrepresentation of policy terms is strictly prohibited."
+    },
+    {
+        "title": "LIC Training and Development Policy",
+        "content": "New employees and agents must complete mandatory training programs before handling customer policies. Periodic compliance training is conducted annually."
+    }
+]
